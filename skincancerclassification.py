@@ -11,7 +11,6 @@ Original file is located at
 Classification of skin lesion images into 9 classes using PyTorch, comparing a basic CNN with pre-trained DenseNet121 and EfficientNetB4.
 """
 
-!pip install -q kagglehub gradio
 
 import os
 import kagglehub
